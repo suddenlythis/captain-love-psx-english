@@ -1,0 +1,13 @@
+Captain Love (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+d9a85b702874588ee1d9c268cc10dcc098e467d4  CaptainLove-EN-v1.0.zip
+
+Files inside the zip
+eb671f10e3da75c36d932772267af0a679e81ec7  CaptainLove-EN-v1.0.xdelta
+
+Your original files
+092bb0915f0ad4745fb8c94a5ca73c052ae4659f  Captain Love (Japan).bin
+
+After patching
+180995b2b3185a1f64f63c716ab80c592ddf9fe2  Captain Love (English).bin
